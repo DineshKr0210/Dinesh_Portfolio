@@ -6,10 +6,7 @@ import { Component } from '@angular/core';
   styleUrls: ['./home.component.css']
 })
 export class HomeComponent {
-  scrollToProjects(): void {
-    const element = document.getElementById('experience');
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  }
+  openProject(): void {
+  window.open('https://thecommonseatery.vercel.app/', '_blank');
+}
 }

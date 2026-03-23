@@ -95,6 +95,26 @@
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 
+.message {
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  animation: slideDown 0.35s ease-out;
+}
+
+.success-message {
+  background-color: rgba(34, 197, 94, 0.1);
+  border: 1px solid #22c55e;
+  color: #86efac;
+}
+
+.error-message {
+  background-color: rgba(239, 68, 68, 0.1);
+  border: 1px solid #ef4444;
+  color: #fca5a5;
+}
+
 .form-group {
   margin-bottom: 1.5rem;
   display: flex;
@@ -128,6 +148,12 @@
   box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
 }
 
+.form-group input:disabled,
+.form-group textarea:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
 .submit-button {
   width: 100%;
   padding: 0.75rem 2rem;
@@ -142,16 +168,23 @@
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 
-.submit-button:hover {
+.submit-button:hover:not(:disabled) {
   transform: translateY(-4px);
   background: #FDB913;
   border-color: #FDB913;
   box-shadow: 0 8px 24px rgba(253, 185, 19, 0.15);
 }
 
-.submit-button:active {
+.submit-button:active:not(:disabled) {
   transform: translateY(0);
   background: #E6B800;
+}
+
+.submit-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  background: #FFD700;
+  transform: none;
 }
 
 @keyframes fadeInDown {
@@ -184,6 +217,17 @@
   to {
     opacity: 1;
     transform: translateX(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
