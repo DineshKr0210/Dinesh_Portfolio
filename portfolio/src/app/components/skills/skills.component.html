@@ -1,0 +1,18 @@
+<section id="skills" class="skills">
+  <div class="skills-container">
+    <div class="section-header">
+      <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+      <p class="section-subtitle">Technologies and tools I'm proficient with</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-category" *ngFor="let category of skillCategories">
+        <h3 class="category-title">{{ category.category }}</h3>
+        <div class="skills-list">
+          <div class="skill-item" *ngFor="let skill of category.skills">
+            <span class="skill-name">{{ skill }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

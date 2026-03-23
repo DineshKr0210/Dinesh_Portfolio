@@ -1,0 +1,152 @@
+.skills {
+  padding: 3rem 2rem;
+  background-color: #000000;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.skills-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.5px;
+}
+
+.highlight {
+  color: #FDB913;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: #999999;
+  font-weight: 400;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.skill-category {
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  border-radius: 10px;
+  padding: 2rem;
+  transition: all 0.35s ease;
+  animation: slideIn 0.6s ease-out;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.skill-category:hover {
+  transform: translateY(-6px);
+  border-color: #FDB913;
+  box-shadow: 0 8px 24px rgba(253, 185, 19, 0.15);
+}
+
+.category-title {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.2rem;
+  color: #FDB913;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  letter-spacing: -0.5px;
+}
+
+.category-title::before {
+  content: '';
+  width: 3px;
+  height: 20px;
+  background: #FDB913;
+  border-radius: 1px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.skill-item {
+  animation: popIn 0.4s ease-out;
+}
+
+.skill-name {
+  display: inline-block;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #333333;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.35s ease;
+  cursor: default;
+}
+
+.skill-name:hover {
+  background: #FFD700;
+  border-color: #FFD700;
+  color: #000000;
+  box-shadow: 0 8px 24px rgba(255, 215, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+}

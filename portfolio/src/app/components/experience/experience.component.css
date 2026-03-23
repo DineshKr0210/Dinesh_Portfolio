@@ -1,0 +1,184 @@
+.experience {
+  padding: 3rem 2rem;
+  background-color: #000000;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.experience-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.5px;
+}
+
+.highlight {
+  color: #FDB913;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: #999999;
+  font-weight: 400;
+}
+
+.timeline {
+  position: relative;
+  padding: 2rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.timeline-item {
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 2rem;
+  animation: fadeIn 0.8s ease-out;
+  position: relative;
+}
+
+.timeline-dot {
+  width: 16px;
+  height: 16px;
+  background: #FDB913;
+  border-radius: 50%;
+  border: 2px solid #FDB913;
+  flex-shrink: 0;
+  margin-top: 1rem;
+  box-shadow: 0 0 20px rgba(253, 185, 19, 0.2);
+}
+
+.timeline-content {
+  flex: 1;
+  background-color: #1a1a1a;
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid #333333;
+  transition: all 0.35s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.timeline-content:hover {
+  transform: translateY(-6px);
+  border-color: #FDB913;
+  box-shadow: 0 8px 24px rgba(253, 185, 19, 0.15);
+}
+
+.company-name {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.job-title {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.duration {
+  margin: 0.5rem 0 1rem 0;
+  font-size: 0.9rem;
+  color: #999999;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.responsibilities {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.responsibilities li {
+  padding: 0.5rem 0 0.5rem 1.5rem;
+  color: #e2e8f0;
+  position: relative;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.responsibilities li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: #FFD700;
+  font-weight: bold;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.tech-tag {
+  background-color: #0f172a;
+  color: #FFD700;
+  padding: 0.35rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  border: 1px solid #FFD700;
+  transition: all 0.35s ease;
+}
+
+.tech-tag:hover {
+  background-color: #FFD700;
+  border-color: #FFD700;
+  box-shadow: 0 8px 24px rgba(255, 215, 0, 0.15);
+  color: #020617;
+  transform: translateY(-3px);
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .timeline-item {
+    margin-left: 0;
+    flex-direction: row;
+  }
+
+  .timeline-content {
+    margin-left: 0;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+}

@@ -1,0 +1,24 @@
+<section id="experience" class="experience">
+  <div class="experience-container">
+    <div class="section-header">
+      <h2 class="section-title">Work <span class="highlight">Experience</span></h2>
+      <p class="section-subtitle">My professional journey and key projects</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item" *ngFor="let exp of experiences">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3 class="company-name">{{ exp.company }}</h3>
+          <p class="job-title">{{ exp.role }}</p>
+          <p class="duration">{{ exp.duration }}</p>
+          <ul class="responsibilities">
+            <li *ngFor="let desc of exp.description">{{ desc }}</li>
+          </ul>
+          <div class="tech-stack">
+            <span class="tech-tag" *ngFor="let tech of exp.technologies">{{ tech }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
